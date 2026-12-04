@@ -16,7 +16,7 @@ The user wants one self-contained HTML deliverable. The complete wording is revi
 
 ## Why the report is self-contained HTML
 
-The user approved the ACE deck's graphite-and-red 16:10 presentation style for reports. Inline assets and code keep the HTML portable and usable offline without a folder of linked images or conversion sidecars.
+The report keeps the ACE deck's graphite-and-red visual style. The user now prefers a full-width viewport layout for desktop and fullscreen presentation. Inline assets and code keep the HTML portable and usable offline without a folder of linked images or conversion sidecars.
 
 ## Why presentation layout uses slides
 
@@ -36,4 +36,4 @@ The writing guidance adapts the supplied humanizer-zh principles to supervisor-f
 
 ## Why images are optional and selected per item
 
-The agent recommends a picture when it improves understanding, then offers AI generation, an author-provided image, or no image. Selected images sit below the related item and are embedded in the HTML. Generated illustrations must not suggest invented measurements or results; captions and placements are reviewed with the full draft.
+The agent screens the confirmed work before drafting and bundles the strongest visual suggestions into one confirmation. The author can choose individual visuals or skip them all. Selected images sit below the related item and are embedded in the HTML. Generated illustrations must not suggest invented measurements or results; captions and placements are reviewed with the full draft.
